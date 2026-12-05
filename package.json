@@ -1,0 +1,8 @@
+{
+  "name": "imageviewer",
+  "productName": "ImageViewer",
+  "version": "1.5.23",
+  "description": "Pepo",
+  "author": "ImageViewer",
+  "main": "main.js"
+}
